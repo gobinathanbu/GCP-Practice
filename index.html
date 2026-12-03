@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACE Path: Learn Google Cloud Visually (unofficial)</title>
+  <meta name="description" content="Free, unofficial visual course for learning Google Cloud and preparing for the Associate Cloud Engineer exam." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo"><span>AP</span></div>
+        <div><b>ACE Path</b><small>Zero → Associate Cloud Engineer</small></div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+    </aside>
+    <main class="main">
+      <button class="btn menu-btn" onclick="document.getElementById('sidebar').classList.toggle('open')">☰ Menu</button>
+      <div id="view"></div>
+      <footer class="site-note"><b>Unofficial study app.</b> Not affiliated with, sponsored by or endorsed by Google. Google Cloud and related names are trademarks of Google LLC. Content was created with AI help and may contain mistakes, so check the official documentation. The practice questions are original and are not real exam questions. The labs have not been tested in a live account, and cloud resources can cost money: set a budget alert and always clean up.</footer>
+    </main>
+  </div>
+
+  <!-- Content (plain JS files so the app works by just double-clicking index.html) -->
+  <script src="js/diagrams.js"></script>
+  <script src="js/data/modules-part1.js"></script>
+  <script src="js/data/modules-part2.js"></script>
+  <script src="js/data/modules-part3.js"></script>
+  <script src="js/data/mock-exam.js"></script>
+  <script src="js/data/extras.js"></script>
+  <script src="js/data/expansion-modules.js"></script>
+  <script src="js/data/expansion-lessons.js"></script>
+  <script src="js/data/expansion-questions.js"></script>
+  <script src="js/data/exam-guide.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
